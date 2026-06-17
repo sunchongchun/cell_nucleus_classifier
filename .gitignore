@@ -1,0 +1,8 @@
+data/
+outputs/
+model_cache/
+figures/
+__pycache__/
+*.pyc
+*.pth
+
